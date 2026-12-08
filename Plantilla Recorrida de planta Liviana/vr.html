@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="description" content="Escena de realidad virtual creada con Three.js, WebXR y XR Components." />
+		<title>Proyecto de realidad virtual</title>
+		<link rel="stylesheet" href="/src/styles.css" />
+	</head>
+	<body class="scene-page">
+		<header class="scene-toolbar">
+			<a class="back-link" href="/" aria-label="Volver al inicio">← Inicio</a>
+			<div>
+				<p class="scene-label">Plantilla B</p>
+				<h1>Proyecto de realidad virtual</h1>
+			</div>
+			<p class="scene-help">Podés explorar la escena en pantalla o entrar en VR desde un dispositivo compatible.</p>
+		</header>
+		<div id="scene-container" aria-label="Escena tridimensional preparada para realidad virtual"></div>
+		<div id="xr-button-container" aria-live="polite"></div>
+		<script type="module" src="/src/main-vr.js"></script>
+	</body>
+</html>
